@@ -7,10 +7,7 @@ mod event_chain;
 mod hash;
 mod official_attestation;
 mod package;
-#[cfg_attr(
-    not(any(target_os = "windows", target_os = "linux")),
-    allow(dead_code)
-)]
+#[cfg_attr(not(any(target_os = "windows", target_os = "linux")), allow(dead_code))]
 mod signing;
 mod timestamp;
 mod timestamp_package;
